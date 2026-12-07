@@ -1,0 +1,151 @@
+.sensors-page {
+  --sensor-dark: var(--dark);
+  --sensor-green: var(--green);
+  --sensor-light: var(--light);
+  --sensor-paper: var(--paper);
+}
+
+.sensors-container {
+  width: 100%;
+  margin: auto;
+}
+
+.sensors-header,
+.sensors-card-header,
+.sensors-form-header,
+.sensors-form-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.sensors-header {
+  margin-bottom: 24px;
+}
+
+
+.sensors-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 20px;
+}
+
+.sensors-card,
+.sensors-form-container {
+  padding: 24px;
+  border: 1px solid var(--green);
+  border-radius: 12px;
+  background: var(--paper);
+  color: var(--dark);
+  min-width: 0;
+}
+
+.sensors-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.sensors-card-header h2 {
+  margin: 0;
+}
+
+.sensors-id,
+.sensors-date,
+.sensors-field small {
+  color: var(--green);
+  font-size: 0.85rem;
+}
+
+
+.sensors-value {
+  padding: 16px;
+  margin: 16px 0;
+  border: 1px solid var(--green);
+  border-radius: 8px;
+  color: var(--dark);
+  background: var(--light);
+  font-size: 1.6rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.sensors-details {
+  margin-bottom: 16px;
+}
+
+.sensors-status {
+  padding: 4px 10px;
+  border: 1px solid var(--green);
+  border-radius: 6px;
+  background: var(--light);
+  color: var(--dark);
+}
+
+
+.sensors-edit {
+  margin-top: auto;
+  width: 100%;
+}
+
+.sensors-delete,
+.sensors-close,
+.sensors-button-secondary {
+  background: var(--paper);
+  color: var(--dark);
+  border: 2px solid var(--green);
+}
+
+.sensors-delete:hover,
+.sensors-close:hover,
+.sensors-button-secondary:hover {
+  background: var(--green);
+  color: var(--paper);
+}
+
+.sensors-delete,
+.sensors-close {
+  width: 44px;
+  height: 44px;
+  padding: 8px;
+}
+
+
+.sensors-form-container {
+  max-width: 650px;
+  margin: 0 auto 24px;
+}
+
+.sensors-form-header {
+  margin-bottom: 20px;
+}
+
+.sensors-field select,
+.sensors-field input {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 2px solid var(--green);
+  border-radius: 6px;
+  background: var(--paper);
+  color: var(--dark);
+}
+
+.sensors-field input[readonly] {
+  background: var(--light);
+  color: var(--dark);
+}
+
+.sensors-form-actions {
+  justify-content: flex-end;
+}
+
+
+.sensors-message {
+  padding: 12px;
+  border: 2px solid var(--green);
+  border-radius: 8px;
+  background: var(--light);
+  color: var(--dark);
+}
